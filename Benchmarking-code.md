@@ -1,6 +1,6 @@
 # Inputs
 The benchmarking tool takes as input:
-* A "gold standard" output in [TAB delimited format]()
+* A "gold standard" output in [TAB delimited format](https://github.com/NCBI-Codeathons/psss-team2/wiki/Tab-delimited-representation-of-matches)
 * The file paths to the query and reference contigs sets. The reference may comprise one or more paths to metagenomic samples.
 * The path to an executable that will run the code being benchmarked
 
