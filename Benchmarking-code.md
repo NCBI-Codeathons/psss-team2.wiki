@@ -30,11 +30,11 @@ row in the gold standard
   row in the gold standard that does not have a corresponding row in the output
 of the benchmarked tool
 
-**precision**:
-  $$precision = \frac{TP}{TP+FP}$$
+**precision**: 
+  the number of TP divided by TP+FP
 
 **recall**:
-  $$recall = \frac{TP}{TP+FN}$$
+  the number of TP divided by TP+FN
 
 **maximum memory usage**:
   [TODO] definitions for single thread, multi-thread, and distributed computation versions
