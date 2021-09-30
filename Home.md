@@ -56,7 +56,7 @@ A   B   96.7    900    *   *   50   950    1050    1850    *   *
 * [TODO] to be defined later
 
 ### Interleaved/multi-matched
-[TODO] to be defined later
+* [TODO] to be defined later
  
 ## Limitations
 
