@@ -20,19 +20,21 @@ are examples of valid containment relationships.
 
 #### A completely contained
 ```
-qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
-A   B   98.2    1000    *   *   1   1000    2000    3000    *   *
+| qseqid | sseqid | pident | length | mismatch | gapopen | qstart | qend | sstart | send | evalue | bitscore |
+|--------|--------|--------|--------|----------|---------|--------|------|--------|------|--------|----------|
+|    A   |    B   |  98.2  |  1000  |     *    |     *   |   1    | 1000 |  2000  | 3000 |    *   |     *    |
 ```
 #### A has "overhang" at 5' end
 ```
 | qseqid | sseqid | pident | length | mismatch | gapopen | qstart | qend | sstart | send | evalue | bitscore |
 |--------|--------|--------|--------|----------|---------|--------|------|--------|------|--------|----------|
 |    A   |    B   |  97.0  |  960   |     *    |     *   |   40   | 1000 |   1    |  960 |    *   |     *    |
-  ```
+```
 #### A has overhangs at both ends
 ```
-qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
-A   B   96.7    965    *   *   30   995    1000    1965    *   *
+| qseqid | sseqid | pident | length | mismatch | gapopen | qstart | qend | sstart | send | evalue | bitscore |
+|--------|--------|--------|--------|----------|---------|--------|------|--------|------|--------|----------|
+|    A   |    B   |  96.7  |  965   |     *    |     *   |   30   |  995 |  1000  | 1965 |    *   |     *    |
 ```
 
 Here are several examples of relationships that don't represent valid containments
