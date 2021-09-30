@@ -39,4 +39,4 @@ For the codeathon, we divided the problem into three sub-problems.
 * [Benchmarking code](https://github.com/NCBI-Codeathons/psss-team2/wiki/3.-Benchmarking-code)
 * [Implementing solutions](https://github.com/NCBI-Codeathons/psss-team2/wiki/4.-Implementing-solutions)
 
-For each sub-problem, we used a [tab-delimited data format]() to characterize containments. 
+For each sub-problem, we used a [tab-delimited data format](https://github.com/NCBI-Codeathons/psss-team2/wiki/Tab-delimited-representation-of-matches) to characterize containments. 
