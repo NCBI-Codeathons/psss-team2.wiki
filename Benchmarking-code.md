@@ -2,7 +2,7 @@
 The benchmarking tool takes as input:
 * A "gold standard" output in [TAB delimited format](https://github.com/NCBI-Codeathons/psss-team2/wiki/Tab-delimited-representation-of-matches)
 * The file paths to the query and reference contigs sets. The reference may comprise one or more paths to metagenomic samples.
-* The path to an executable that will run the code being benchmarked
+* The path to an executable that will run the code being benchmarked. The benchmarked tool must accept two parameters: a path to the query metagenome and a path to one or more reference samples. 
 
 These inputs are provided in [??Yaml file??]
 
@@ -42,13 +42,6 @@ of the benchmarked tool
 **runtime**:
   [TODO] definitions for single thread, multi-thread, and distributed computation versions
 
-Additional reports stratify the accuracy measures described above by the percent identity
-in the gold standard and by the length of the smaller contig in each pair within the
-gold standard.  When stratifying the data, only certain measures can be computed, specifically
-the true positives and false negatives if relying solely on information available in the truth, 
-hence, only recall can be plotted against the percent identity or length of contigs in the 
-gold standard.
+Additional reports stratify the accuracy measures described above by the percent identity in the gold standard and by the length of the smaller contig in each pair within the gold standard.  When stratifying the data, only certain measures can be computed, specifically the true positives and false negatives if relying solely on information available in the truth, hence, only recall can be plotted against the percent identity or length of contigs in the gold standard.
 
-If the tool being benchmarked produces information about the confidence in each containment reported
-we can also stratify the false positives by this confidence information, allowing us to plot
-the precision against either the length of contigs or reported confidence value.
+If the tool being benchmarked produces information about the confidence in each containment reported we can also stratify the false positives by this confidence information, allowing us to plot the precision against either the length of contigs or reported confidence value.
