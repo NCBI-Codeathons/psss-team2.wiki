@@ -41,8 +41,9 @@ Here are several examples of relationships that don't represent valid containmen
 
 #### Low quality alignment
 ```
-qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
-A   B  90.4    1000    *   *   1   1000    2000    3000    *   *
+| qseqid | sseqid | pident | length | mismatch | gapopen | qstart | qend | sstart | send | evalue | bitscore |
+|--------|--------|--------|--------|----------|---------|--------|------|--------|------|--------|----------|
+|    A   |    B   |  90.4  | 1000   |     *    |     *   |    1   | 1000 |  2000  | 3000 |    *   |     *    |
 ```
 
 #### Insufficient "breadth" of alignment
