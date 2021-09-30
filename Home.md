@@ -31,10 +31,12 @@ Here are several examples of relationships that don't represent valid containmen
 ## Limitations
 The task being benchmarked involves comparisons between **contigs** rather than individual reads.  Thus, both the query and the reference are assumed to be derived from assembled samples and represented as DNA strings that are relatively long (e.g., longer than 500 basepairs)
 
-# Divide & Conquer
+# Divide & Conquer Approach
 
 For the codeathon, we divided the problem into three sub-problems.
 
 * [Creating a "gold-standard" dataset](https://github.com/NCBI-Codeathons/psss-team2/wiki/2.-Creating-a-%22gold-standard%22-dataset)
 * [Benchmarking code](https://github.com/NCBI-Codeathons/psss-team2/wiki/3.-Benchmarking-code)
 * [Implementing solutions](https://github.com/NCBI-Codeathons/psss-team2/wiki/4.-Implementing-solutions)
+
+For each sub-problem, we used a [tab-delimited data format]() to characterize containments. 
