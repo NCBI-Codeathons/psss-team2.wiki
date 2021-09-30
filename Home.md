@@ -8,19 +8,45 @@ In the initial implementation, the focus is solely on containment relationships.
 For the purposes of this application, we define a "match" between two contigs as one of the following cases:
 
 ### Containment
-Given contigs A of length lenA and B of length lenB, we say that A and B have a containment relationship if an alignment exists between A and B that has higher than 95% identity within the aligned region, and that covers more than 95% of the length of the shortest contig. 
+Given contigs A of length lenA and B of length lenB, we say that A and B have a containment
+relationship if an alignment exists between A and B that has higher than 95% identity within the aligned
+region, and that covers more than 95% of the length of the shortest contig. 
 
-A containment should be reported irrespective of whether the query is the longer or the shorter among the contigs in the containment.  
+A containment should be reported irrespective of whether the query is the longer or the shorter
+among the contigs in the containment.  
 
-Assume the length of contig A is 1000 bp and the length of contig B is 10000, the following are examples of valid containment relationships.
+Assume the length of contig A is 1000 bp and the length of contig B is 4000, the following
+are examples of valid containment relationships.
 
-* [TODO - include several examples of tab-delimited output for correct and incorrect matches]
-* [TODO - all of A included]
-* [TODO - < 5% of A mismatches at one or both ends]
+#### A completely contained
+```
+qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
+A   B   98.2    1000    *   *   1   1000    2000    3000    *   *
+```
+#### A has "overhang" at 5' end
+```
+qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
+A   B   97.0    960    *   *   40   1000    1    960    *   *
+```
+#### A has overhangs at both ends
+```
+qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
+A   B   96.7    965    *   *   30   995    1000    1965    *   *
+```
 
 Here are several examples of relationships that don't represent valid containments
-* [TODO - alignment < 95% ]
-* [TODO - < 95% of A matches with mismatches at one or both ends]
+
+#### Low quality alignment
+```
+qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
+A   B  90.4    1000    *   *   1   1000    2000    3000    *   *
+```
+
+#### Insufficient "breadth" of alignment
+```
+qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
+A   B   96.7    900    *   *   50   950    1050    1850    *   *
+```
 
 ### Overlap
 * [TODO] to be defined later
