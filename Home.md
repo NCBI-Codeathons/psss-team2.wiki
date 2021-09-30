@@ -1,4 +1,4 @@
-# Benchmarkig Metagenomic Contig Matches
+# Benchmarking Metagenomic Contig Matches
 
 This project contains code for evaluating the performance and accuracy of tools for identifying the similarity between one or more query contigs and a "reference" collection of metagenomic samples.
 
