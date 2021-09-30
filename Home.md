@@ -1,4 +1,4 @@
-# Introduction
+# Identifying contig similarity across metagenomic datasets
 
 This project contains code for evaluating the performance and accuracy of tools for identifying the similarity between one or more query contigs and a "reference" collection of metagenomic samples.
 
