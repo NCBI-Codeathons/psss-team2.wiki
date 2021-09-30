@@ -14,20 +14,20 @@ A containment should be reported irrespective of whether the query is the longer
 
 Assume the length of contig A is 1000 bp and the length of contig B is 10000, the following are examples of valid containment relationships.
 
-*[TODO - include several examples of tab-delimited output for correct and incorrect matches]
-*[TODO - all of A included]
-*[TODO - < 5% of A mismatches at one or both ends]
+* [TODO - include several examples of tab-delimited output for correct and incorrect matches]
+* [TODO - all of A included]
+* [TODO - < 5% of A mismatches at one or both ends]
 
 Here are several examples of relationships that don't represent valid containments
-*[TODO - alignment < 95% ]
-*[TODO - < 95% of A matches with mismatches at one or both ends]
+* [TODO - alignment < 95% ]
+* [TODO - < 95% of A matches with mismatches at one or both ends]
 
 ### Overlap
-*[TODO] to be defined later
+* [TODO] to be defined later
 
 ### Inner match 
-*[TODO - get better name]
-*[TODO] to be defined later
+* [TODO] get better name
+* [TODO] to be defined later
 
 ## Limitations
 
