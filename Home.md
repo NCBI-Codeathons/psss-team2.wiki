@@ -55,6 +55,9 @@ A   B   96.7    900    *   *   50   950    1050    1850    *   *
 * [TODO] get better name
 * [TODO] to be defined later
 
+### Interleaved/multi-matched
+[TODO] to be defined later
+ 
 ## Limitations
 
 The task being benchmarked involves comparisons between **contigs** rather than individual reads.  Thus, both the query and the reference are assumed to be derived from assembled samples and represented as DNA strings that are relatively long (e.g., longer than 500 basepairs)
