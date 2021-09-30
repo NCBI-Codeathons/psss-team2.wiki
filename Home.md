@@ -48,8 +48,9 @@ Here are several examples of relationships that don't represent valid containmen
 
 #### Insufficient "breadth" of alignment
 ```
-qseqid sseqid	pident	length	mismatch	gapopen	qstart	qend	sstart	send	evalue	bitscore
-A   B   96.7    900    *   *   50   950    1050    1850    *   *
+| qseqid | sseqid | pident | length | mismatch | gapopen | qstart | qend | sstart | send | evalue | bitscore |
+|--------|--------|--------|--------|----------|---------|--------|------|--------|------|--------|----------|
+|    A   |    B   |  96.7  |  900   |     *    |     *   |   50   |  950 |  1050  | 1850 |    *   |     *    |
 ```
 
 ### Overlap
