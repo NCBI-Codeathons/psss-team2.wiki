@@ -1,5 +1,3 @@
-# Tab-delimited representation of matches
-
 In all analyses, we are using a modified version of the BLAST tabular output (`--outfmt 6`) to identify and characterize containments. BLAST outputs the following fields, separated by `TAB` characters:
 
    1. **qseqid**:
