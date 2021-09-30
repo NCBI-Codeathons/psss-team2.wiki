@@ -36,4 +36,6 @@ In all analyses, we are using a modified version of the BLAST tabular output (`-
    12. **bitscore**:    
        bit score
 
+The gold standard output must include field 1-4,7-10, with the other fields optional. The benchmarked tool must include fields 1 and 2 with the other fields optional (i.e., it suffices to report a relationship exists between the contigs).
+
 The files must only include the rows that correspond to valid matches between the contigs.
